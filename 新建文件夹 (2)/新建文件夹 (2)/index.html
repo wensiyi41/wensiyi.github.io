@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Basic character encoding and document settings -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Wander Guide offers simple travel tips, packing advice, and sample itineraries for city breaks.">
+  <meta name="keywords" content="travel, city guide, travel tips, itinerary, destinations">
+  <meta name="author" content="Travel Guide Student Project">
+
+  <title>Wander Guide | Home</title>
+
+  <!-- This page uses the shared external stylesheet style.css -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Flexbox navigation: its links and layout are controlled by CSS -->
+  <nav class="nav-container" aria-label="Main navigation">
+    <a class="nav-item active" href="index.html" aria-current="page">Home</a>
+    <a class="nav-item" href="destinations.html">Destinations</a>
+  </nav>
+
+  <!-- A page heading introduces the travel guide -->
+  <header class="page-header">
+    <p class="eyebrow">Plan less. Discover more.</p>
+    <h1>Wander Guide</h1>
+    <p class="intro">Simple advice for a memorable city adventure.</p>
+  </header>
+
+  <main class="page-shell">
+    <!-- Image-text float layout: the float is contained using clearfix -->
+    <section class="feature clearfix" aria-labelledby="welcome-heading">
+      <img
+        class="travel-img"
+        src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=900&q=85"
+        alt="A traveler overlooking a scenic mountain lake"
+      >
+      <div class="feature-copy">
+        <h2 id="welcome-heading">Travel with confidence</h2>
+        <p>
+          A great trip does not need to be complicated. Choose one or two
+          main sights for each day, leave room for spontaneous walks, and
+          spend time enjoying local food and neighbourhood streets.
+        </p>
+        <p>
+          This guide gives you a practical starting point for planning a
+          relaxed city break, whether it is your first trip or your tenth.
+        </p>
+      </div>
+    </section>
+
+    <!-- An unordered list demonstrates a list of helpful items -->
+    <section class="content-section">
+      <h2>What to Pack</h2>
+      <ul class="travel-list">
+        <li>Comfortable walking shoes</li>
+        <li>A reusable water bottle</li>
+        <li>A phone or offline travel map</li>
+        <li>A light jacket for changing weather</li>
+        <li>One small bag for daily essentials</li>
+      </ul>
+    </section>
+
+    <!-- A table presents a simple daily schedule -->
+    <section class="content-section">
+      <h2>Sample Daily Trip Plan</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Time</th>
+              <th scope="col">Activity</th>
+              <th scope="col">Travel Tip</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Morning</td>
+              <td>Visit a museum or famous landmark</td>
+              <td>Book tickets and arrive early</td>
+            </tr>
+            <tr>
+              <td>Afternoon</td>
+              <td>Explore the old town</td>
+              <td>Carry a map and take short breaks</td>
+            </tr>
+            <tr>
+              <td>Evening</td>
+              <td>Eat at a local restaurant</td>
+              <td>Try one traditional dish</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- A link is styled as a button with a CSS hover effect -->
+    <div class="button-row">
+      <a class="button" href="destinations.html">Explore Destinations</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Wander Guide. Travel well and travel respectfully.</p>
+  </footer>
+</body>
+</html>

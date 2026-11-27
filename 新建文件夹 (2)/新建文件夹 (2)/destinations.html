@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Define the character set and make the layout work on mobile screens -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore Lisbon, Rome, and Prague with a short guide to highlights, costs, and travel styles.">
+  <meta name="keywords" content="Lisbon, Rome, Prague, European destinations, city breaks">
+  <meta name="author" content="Travel Guide Student Project">
+
+  <title>Wander Guide | Destinations</title>
+
+  <!-- Shared external CSS keeps both pages visually consistent -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- The navigation uses a flex container in the external stylesheet -->
+  <nav class="nav-container" aria-label="Main navigation">
+    <a class="nav-item" href="index.html">Home</a>
+    <a class="nav-item active" href="destinations.html" aria-current="page">Destinations</a>
+  </nav>
+
+  <header class="page-header">
+    <p class="eyebrow">Three inspiring city breaks</p>
+    <h1>Destinations</h1>
+    <p class="intro">Choose a city that matches your travel style.</p>
+  </header>
+
+  <main class="page-shell">
+    <!-- Featured image and text use float plus clearfix for the requested layout -->
+    <section class="feature clearfix" aria-labelledby="destination-heading">
+      <img
+        class="travel-img"
+        src="https://images.unsplash.com/photo-1473951574080-01fe45ec8643?auto=format&fit=crop&w=900&q=85"
+        alt="Historic European buildings beside a canal"
+      >
+      <div class="feature-copy">
+        <h2 id="destination-heading">Find your next city</h2>
+        <p>
+          Lisbon is bright and hilly, Rome combines ancient history with lively
+          streets, and Prague offers fairytale architecture beside the river.
+          Each destination has a unique pace and food culture.
+        </p>
+        <p>
+          Compare the highlights below, then choose a city based on your budget,
+          available time, and the experiences you enjoy most.
+        </p>
+      </div>
+    </section>
+
+    <!-- A list highlights experiences visitors can choose from -->
+    <section class="content-section">
+      <h2>Things to Search For</h2>
+      <ul class="travel-list">
+        <li>Historic old town walking routes</li>
+        <li>Local markets and traditional cafés</li>
+        <li>Riverside viewpoints and sunset walks</li>
+        <li>Museums with advance ticket options</li>
+      </ul>
+    </section>
+
+    <!-- Destination comparison table -->
+    <section class="content-section">
+      <h2>Destination Comparison</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">City</th>
+              <th scope="col">Best Known For</th>
+              <th scope="col">Suggested Trip</th>
+              <th scope="col">Travel Style</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Lisbon</td>
+              <td>Tram rides and tiled streets</td>
+              <td>3–4 days</td>
+              <td>Food, views, coastal trips</td>
+            </tr>
+            <tr>
+              <td>Rome</td>
+              <td>Ancient landmarks and piazzas</td>
+              <td>4–5 days</td>
+              <td>History and local cuisine</td>
+            </tr>
+            <tr>
+              <td>Prague</td>
+              <td>Castle views and historic bridges</td>
+              <td>3 days</td>
+              <td>Architecture and photography</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <div class="button-row">
+      <a class="button" href="index.html">Back to Home</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Wander Guide. Destinations and prices may change.</p>
+  </footer>
+</body>
+</html>
